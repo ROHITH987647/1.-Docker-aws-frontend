@@ -1,8 +1,8 @@
 import axios from "axios";
 
-const API_URL = "http://ec2-3-110-147-83.ap-south-1.compute.amazonaws.com:8081/api/cart";
+const API_URL = "ec2-13-60-88-201.eu-north-1.compute.amazonaws.com";
 
-const API_BASE = "http://ec2-3-110-147-83.ap-south-1.compute.amazonaws.com:8081/api/cart";
+const API_BASE = "ec2-13-60-88-201.eu-north-1.compute.amazonaws.com";
 
 export const addToCart = async (userId, productId) => {
   return await axios.post(`${API_BASE}/add`, {
